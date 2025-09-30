@@ -74,7 +74,7 @@ import Chatbot from "https://cdn.n8nchatui.com/v1/embed.js";
         "textInput": {
           "placeholder": "Type your query",
           "backgroundColor": "#ffffff",
-          "textColor": "#232426",
+          "textColor": "#1c1d1f",
           "sendButtonColor": "#009caf",
           "maxChars": 50,
           "maxCharsWarningMessage": "You exceeded the characters limit. Please input less than 50 characters.",
