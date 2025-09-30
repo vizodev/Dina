@@ -1,5 +1,6 @@
 "use client";
 import { useEffect } from "react";
+import Image from "next/image";
 
 export default function Home() {
   useEffect(() => {
@@ -93,8 +94,24 @@ import Chatbot from "https://cdn.n8nchatui.com/v1/embed.js";
   }, []);
 
   return (
-    <main>
-      <h1>Chat Dina</h1>
+    <main
+      style={{
+        minHeight: "100vh",
+        minWidth: "100vw",
+        position: "relative",
+        overflow: "hidden",
+      }}
+    >
+      <Image
+        src="/dinaco.svg"
+        alt="Background"
+        fill
+        style={{
+          objectFit: "cover",
+          zIndex: 0,
+        }}
+        priority
+      />
     </main>
   );
 }
